@@ -22,54 +22,76 @@
 <script defer src="youtube-gallery.js"></script><link href="refinements.css?v=20261116-royal" rel="stylesheet">
 <link href="mic-hello.css?v=20261119" rel="stylesheet">
 <script defer src="mic-hello.js?v=20261119"></script>
+<link rel="stylesheet" href="stage-home.css">
 </head>
 
 <body class="home-page">
 <a class="skip" href="#main">Skip to content</a>
 <header class="navbar"><a aria-label="Irfan Beremcee home" class="brand" href="index.html"><span>IRFAN</span><strong>BEREMCEE<span class="period">.</span></strong></a><button aria-controls="navlinks" aria-expanded="false" aria-label="Toggle navigation" class="menu-toggle" id="menuToggle" type="button"><span class="menu-icon" aria-hidden="true"><i></i><i></i><i></i></span></button>
-<nav class="navlinks" id="navlinks" aria-label="Main navigation"><a href="weddings.html">Weddings</a><a href="corporate.html">Corporate</a><a href="hias.html">HIAS Acara</a><a href="index.html#showreel">Portfolio</a><a href="index.html#reviews">Reviews</a><a href="index.html#about">Siapa Irfan?</a><button class="nav-action enquiry-trigger" data-enquiry="Other event" type="button">Check your date <span class="ui-arrow ui-arrow-ne" aria-hidden="true"></span></button></nav></header><div aria-label="Irfan Beremcee hosting philosophy" class="signature-ribbon" role="note"><span class="signature-ribbon-copy">It may be one of my days, but it is your only day.</span></div>
+<nav class="navlinks" id="navlinks" aria-label="Main navigation"><a href="weddings.html">Weddings</a><a href="corporate.html">Corporate</a><a href="hias.html">HIAS Acara</a><a href="index.html#showreel">Portfolio</a><a href="index.html#reviews">Reviews</a><a href="index.html#about">Siapa Irfan?</a><button class="nav-action enquiry-trigger" data-enquiry="Other event" type="button">Check your date <span class="ui-arrow ui-arrow-ne" aria-hidden="true"></span></button></nav></header>
 
 <main id="main">
-<section class="home-hero"><div class="home-hero-left">
-<p class="overline sage-text">HELLO, I’M IRFAN · BILINGUAL EMCEE IN MALAYSIA</p>
-<h1>Hi, I’m Irfan.<br><em>Come on in.</em>
-</h1>
-<p class="hero-desc">I’ll be the one holding the microphone, but this occasion is all about you. Tell me what you’re planning, who’s coming, and what you want everyone to feel. We’ll take it from there.</p>
-<div class="hero-actions">
-<button class="cta cta-sage enquiry-trigger" data-enquiry="Other event" type="button">Tell me about your event <span class="ui-arrow ui-arrow-ne" aria-hidden="true"></span></button><a class="under-link" href="#hello">Get to know me <span class="ui-arrow ui-arrow-down" aria-hidden="true"></span></a>
-</div>
-<button class="mic-hello" data-mic-hello type="button" aria-label="Play Irfan’s welcome greeting" aria-pressed="false" aria-describedby="micHint" hidden>
+<section class="home-hero stage-hero" aria-labelledby="stage-title">
+  <div class="stage-visual home-hero-right"><img src="assets/emcee-irfan-portrait.jpg" alt="Irfan in baju Melayu, welcoming wedding guests with a microphone." fetchpriority="high" width="854" height="1280"></div>
+  <div class="stage-copy">
+    <p class="stage-location">Bilingual emcee <span> / </span> Kuala Lumpur</p>
+    <h1 id="stage-title">Irfan<br>BerEmcee<span>.</span></h1>
+    <p class="stage-intro">Saya Irfan. I host akad nikah, wedding receptions and corporate events in Bahasa Melayu and English.</p>
+    <div class="stage-actions"><button type="button" class="enquiry-trigger stage-check" data-enquiry="Other event">Enquire about your date</button><a href="#showreel">Watch me host</a></div>
+    <button class="mic-hello" data-mic-hello type="button" aria-label="Play Irfan’s welcome greeting" aria-pressed="false" aria-describedby="micHint" hidden>
 <span class="mic-disc" aria-hidden="true"><svg viewBox="0 0 32 32"><rect x="11" y="3" width="10" height="17" rx="5"/><path d="M7 14v2a9 9 0 0 0 18 0v-2M16 25v5M11 30h10M12 9h8M12 13h8"/></svg></span>
 <span class="mic-copy"><strong id="micLabel">Tap the mic. Meet your emcee.</strong><small id="micHint">A quick hello, in my own voice.</small></span>
 <span class="mic-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
 </button>
 <audio id="micGreeting" preload="none" src="assets/irfan-welcome.m4a"></audio>
 <span class="mic-status" id="micStatus" role="status" aria-live="polite"></span>
-<div class="hero-bottom">
-<span>BAHASA MELAYU &amp; ENGLISH</span><span>WEDDINGS · CORPORATE</span>
+  </div>
+</section>
+<div aria-label="Irfan Beremcee hosting philosophy" class="signature-ribbon" role="note"><span class="signature-ribbon-copy">It may be one of my days, but it is your only day.</span></div>
+<div id="work"><section id="showreel" class="youtube-section section-shell stage-work" aria-labelledby="youtubeTitle">
+<h2 id="youtubeTitle">Watch me host.</h2>
+<div class="stage-pair"><article class="video-card" data-video-id="lw_I4qJFunM"><button class="video-poster" type="button" data-video-play="lw_I4qJFunM" aria-label="Play Royal wedding protocol"><img src="https://i.ytimg.com/vi/lw_I4qJFunM/hqdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="video-play-icon" aria-hidden="true"></span></button>
+<div class="video-meta"><div><small>Wedding</small><span>Royal wedding protocol</span></div><a href="https://www.youtube.com/watch?v=lw_I4qJFunM" target="_blank" rel="noopener noreferrer" aria-label="Watch Royal wedding protocol on YouTube">YouTube</a></div></article>
+<article class="video-card" data-video-id="sQYtW431eq8"><button class="video-poster" type="button" data-video-play="sQYtW431eq8" aria-label="Play Commonwealth Games Athletes Appreciation Dinner"><img src="https://i.ytimg.com/vi/sQYtW431eq8/hqdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="video-play-icon" aria-hidden="true"></span></button>
+<div class="video-meta"><div><small>Corporate</small><span>Commonwealth Games Athletes Appreciation Dinner</span></div><a href="https://www.youtube.com/watch?v=sQYtW431eq8" target="_blank" rel="noopener noreferrer" aria-label="Watch Commonwealth Games Athletes Appreciation Dinner on YouTube">YouTube</a></div></article></div>
+<details class="stage-more"><summary>Five more hosting clips</summary><div class="stage-archive"><article class="video-card" data-video-id="sVjrr1zx-KM"><button class="video-poster" type="button" data-video-play="sVjrr1zx-KM" aria-label="Play Opening salutations in English"><img src="https://i.ytimg.com/vi/sVjrr1zx-KM/hqdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="video-play-icon" aria-hidden="true"></span></button>
+<div class="video-meta"><div><small>English hosting</small><span>Opening salutations in English</span></div><a href="https://www.youtube.com/watch?v=sVjrr1zx-KM" target="_blank" rel="noopener noreferrer" aria-label="Watch Opening salutations in English on YouTube">YouTube</a></div></article>
+<article class="video-card" data-video-id="l4832GxyxyY"><button class="video-poster" type="button" data-video-play="l4832GxyxyY" aria-label="Play Narration"><img src="https://i.ytimg.com/vi/l4832GxyxyY/hqdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="video-play-icon" aria-hidden="true"></span></button>
+<div class="video-meta"><div><small>On the mic</small><span>Narration</span></div><a href="https://www.youtube.com/watch?v=l4832GxyxyY" target="_blank" rel="noopener noreferrer" aria-label="Watch Narration on YouTube">YouTube</a></div></article>
+<article class="video-card" data-video-id="Se1EySUKX2w"><button class="video-poster" type="button" data-video-play="Se1EySUKX2w" aria-label="Play Dance!"><img src="https://i.ytimg.com/vi/Se1EySUKX2w/hqdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="video-play-icon" aria-hidden="true"></span></button>
+<div class="video-meta"><div><small>On the mic</small><span>Dance!</span></div><a href="https://www.youtube.com/watch?v=Se1EySUKX2w" target="_blank" rel="noopener noreferrer" aria-label="Watch Dance! on YouTube">YouTube</a></div></article>
+<article class="video-card" data-video-id="afVYgp3-zP4"><button class="video-poster" type="button" data-video-play="afVYgp3-zP4" aria-label="Play Dhaneeah &amp; Aqil"><img src="https://i.ytimg.com/vi/afVYgp3-zP4/hqdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="video-play-icon" aria-hidden="true"></span></button>
+<div class="video-meta"><div><small>Event clip</small><span>Dhaneeah &amp; Aqil</span></div><a href="https://www.youtube.com/watch?v=afVYgp3-zP4" target="_blank" rel="noopener noreferrer" aria-label="Watch Dhaneeah &amp; Aqil on YouTube">YouTube</a></div></article>
+<article class="video-card" data-video-id="1ThYeK5y-CM"><button class="video-poster" type="button" data-video-play="1ThYeK5y-CM" aria-label="Play Gadaffi &amp; Khue’s photo dash"><img src="https://i.ytimg.com/vi/1ThYeK5y-CM/hqdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="video-play-icon" aria-hidden="true"></span></button>
+<div class="video-meta"><div><small>Wedding</small><span>Gadaffi &amp; Khue’s photo dash</span></div><a href="https://www.youtube.com/watch?v=1ThYeK5y-CM" target="_blank" rel="noopener noreferrer" aria-label="Watch Gadaffi &amp; Khue’s photo dash on YouTube">YouTube</a></div></article></div></details>
+</section></div>
+<section class="service-intro section-shell" id="services"><h2 class="stage-heading">What are you planning?</h2>
+<div class="service-cards">
+<a class="service-card service-wedding" href="weddings.html"><div class="card-art card-wedding-art">
+<img alt="Irfan hosting a wedding ceremony" class="card-art-photo" loading="lazy" src="assets/wedding-stage.jpg">
 </div>
+<div class="service-card-bottom">
+<div>
+<h3>Weddings</h3>
+<p>Personal wedding hosting, storytelling and easy bilingual flow. HIAS team support is a separate service.</p>
 </div>
-<div class="home-hero-right">
-<span class="frame-index">01 / THE HOST</span><div class="portrait-frame"><div class="portrait-shape">
-<img alt="Irfan speaking at a lectern in a black suit" fetchpriority="high" src="assets/corporate-portrait.jpg"><span class="portrait-note">01 / IRFAN, BEHIND THE MIC</span>
-</div></div>
-<div class="hero-side-type">EVERY OCCASION DESERVES ITS OWN VOICE</div>
+<span class="card-arrow ui-arrow ui-arrow-ne" aria-hidden="true"></span>
+</div></a><a class="service-card service-corp" href="corporate.html"><div class="card-art card-corp-art">
+<img alt="Irfan delivering a formal address on stage" class="card-art-photo" loading="lazy" src="assets/corporate-address.jpg">
+</div>
+<div class="service-card-bottom">
+<div>
+<h3>Corporate</h3>
+<p>Conferences, formal ceremonies and moderation, handled with clarity, control and presence.</p>
+</div>
+<span class="card-arrow ui-arrow ui-arrow-ne" aria-hidden="true"></span>
+</div></a>
 </div></section>
 <section aria-labelledby="irfan-testimonials-heading" class="testimonials testimonials--home" id="reviews"><div class="reviews-inner">
-<div class="section-top">
-<span>01 / WORDS FROM REAL CLIENTS</span><span>IRFAN BEREMCEE · KIND WORDS FROM CLIENTS</span>
-</div>
-<div class="reviews-lead">
-<div>
-<p class="overline">THE BEST PART? HEARING FROM YOU.</p>
-<h2 id="irfan-testimonials-heading">Good things,<br><em>from the people who were there.</em>
-</h2>
-</div>
-<p>A few messages that meant a lot to me. Shared in their own words, exactly the way our conversations happen.</p>
-</div>
+<h2 id="irfan-testimonials-heading" class="stage-heading">In their words.</h2>
 <div aria-label="Irfan Beremcee client reviews" class="review-carousel" data-carousel="reviews">
 <div class="carousel-toolbar">
-<span class="carousel-swipe-hint">REAL WORDS · SWIPE THROUGH THE STORIES</span><div class="carousel-controls">
+<span class="carousel-swipe-hint">Client reviews</span><div class="carousel-controls">
 <button aria-label="Previous testimonial" class="carousel-arrow carousel-prev" type="button"><span class="ui-arrow ui-arrow-left" aria-hidden="true"></span></button><span aria-atomic="true" aria-live="polite" class="carousel-count">01 / 09</span><button aria-label="Next testimonial" class="carousel-arrow carousel-next" type="button"><span class="ui-arrow ui-arrow-right" aria-hidden="true"></span></button>
 </div>
 </div>
@@ -177,152 +199,29 @@
 </div>
 </div>
 <div class="review-bottom">
-<p>Ready to explore what we could create for your event?</p>
+<p>Planning your own majlis?</p>
 <button class="cta cta-espresso enquiry-trigger" data-enquiry="Other event" type="button">Talk about your event <span class="ui-arrow ui-arrow-ne" aria-hidden="true"></span></button>
 </div>
 </div></section>
-<section aria-labelledby="helloTitle" class="warm-hello" id="hello">
-<div class="warm-hello-intro">
-<span class="warm-kicker">A QUICK HELLO, BEFORE THE FORMALITIES</span><h2 id="helloTitle">You don’t have to<br><em>have it all figured out.</em>
-</h2>
-</div>
-<div class="warm-hello-detail">
-<p>Maybe you’ve already planned every minute. Maybe you’re still working out the flow. Either way, I’d love to hear about it.</p>
-<p>We'll talk about the people in the room, the moments that matter, and what would make you feel at ease on the day. I’ll bring the mic, and a little calm when things get busy.</p>
-<a href="#services">Come, let me show you what I do <span class="ui-arrow ui-arrow-ne" aria-hidden="true"></span></a>
-</div>
-<div aria-hidden="true" class="warm-signature">— Irfan</div>
-</section>
-
-<section aria-label="Irfan Beremcee philosophy: It may be one of my days, but it is your only day." class="ticker"><span>YOUR STORY, BEAUTIFULLY TOLD</span><span class="ticker-separator" aria-hidden="true"></span><span>MAJLIS YANG PENUH MAKNA</span><span class="ticker-separator" aria-hidden="true"></span><span>YOUR STORY, BEAUTIFULLY TOLD</span><span class="ticker-separator" aria-hidden="true"></span><span>MAJLIS YANG PENUH MAKNA</span></section>
-
-<section class="service-intro section-shell" id="services"><div class="section-top">
-<span>02 / FIND YOUR OCCASION</span><span>ONE HOST, DIFFERENT ROOMS</span>
-</div>
-<div class="service-heading">
-<h2>Different occasions.<br><em>Same personal touch.</em>
-</h2>
-<p>A wedding is wonderfully personal. A corporate event has its own expectations. The way I host changes with the room, but the intention stays the same: make people feel comfortable and keep things running beautifully.</p>
-</div>
-<div class="service-cards">
-<a class="service-card service-wedding" href="weddings.html"><span class="card-index">01 / WEDDING</span><div class="card-art card-wedding-art">
-<img alt="Irfan hosting a wedding ceremony" class="card-art-photo" loading="lazy" src="assets/wedding-stage.jpg"><span class="card-display-serif">A day<br><i>to remember.</i></span>
-</div>
-<div class="service-card-bottom">
-<div>
-<h3>Weddings</h3>
-<p>Personal wedding hosting, storytelling and easy bilingual flow. HIAS team support is a separate service.</p>
-</div>
-<span class="card-arrow ui-arrow ui-arrow-ne" aria-hidden="true"></span>
-</div></a><a class="service-card service-corp" href="corporate.html"><span class="card-index">02 / CORPORATE</span><div class="card-art card-corp-art">
-<img alt="Irfan delivering a formal address on stage" class="card-art-photo" loading="lazy" src="assets/corporate-address.jpg"><span class="card-display-modern">OWN<br>THE<br>ROOM<span class="dot">.</span></span>
-</div>
-<div class="service-card-bottom">
-<div>
-<h3>Corporate</h3>
-<p>Conferences, formal ceremonies and moderation, handled with clarity, control and presence.</p>
-</div>
-<span class="card-arrow ui-arrow ui-arrow-ne" aria-hidden="true"></span>
-</div></a>
-</div></section>
 <section aria-label="Explore HIAS Acara" class="home-hias-feature" id="hias-partner"><div class="home-hias-image"><img alt="HIAS Acara wedding team and couple on a dramatic floral stage" loading="lazy" src="assets/hias-red.jpg"></div>
 <div class="home-hias-copy">
-<p class="overline">HIAS ACARA · THE TEAM SIDE OF THE STORY</p>
-<img alt="HIAS Acara" class="home-hias-logo" src="assets/hias-wordmark.png"><h2>Good friends.<br><em>Even better teamwork.</em>
-</h2>
-<p>When the day needs a little more than an emcee, meet the crew behind HIAS Acara. Wedding coordination, ushering, audio support and a growing collective of hosts, all with that familiar, easygoing warmth.</p>
-<a class="inline-editorial-link" href="hias.html">Explore the HIAS Acara experience <span class="ui-arrow ui-arrow-ne" aria-hidden="true"></span></a>
-</div></section>
 
-<section class="bilingual-band"><p class="overline">A NATURAL ADVANTAGE</p>
-<div>
-<h2>Bahasa Melayu.<br>English. <em>Or both.</em>
-</h2>
-<p>Not word-for-word translation. The right language, for the right audience, at the right moment.</p>
-</div>
-<div class="lang-links">
-<a href="weddings.html#bilingual">For your wedding <span class="ui-arrow ui-arrow-ne" aria-hidden="true"></span></a><a href="corporate.html#bilingual">For your corporate event <span class="ui-arrow ui-arrow-ne" aria-hidden="true"></span></a>
+<img alt="HIAS Acara" class="home-hias-logo" src="assets/hias-wordmark.png"><h2>Meet the HIAS Acara team.</h2>
+<p>Need someone to cue the entrance, welcome your guests or look after sound? Meet the coordinators and emcees I work with.</p>
+<a class="inline-editorial-link" href="hias.html">Meet the team <span class="ui-arrow ui-arrow-ne" aria-hidden="true"></span></a>
 </div></section>
-
-<section aria-labelledby="workTitle" class="selected-work section-shell" id="work">
-<div class="section-top">
-<span>03 / SELECTED MOMENTS</span><span>THE PORTFOLIO · A PREVIEW</span>
-</div>
-<div class="work-heading">
-<div>
-<p class="overline">BEYOND THE MIC</p>
-<h2 id="workTitle">The room remembers<br><em>how it felt.</em>
-</h2>
-</div>
-<p>A few moments from weddings, formal programmes and live hosting. The best way to understand a host is to watch how they hold a room.</p>
-</div>
-<div aria-label="Upcoming portfolio categories" class="work-gallery">
-<a class="work-tile tile-wedding" href="weddings.html"><span class="tile-meta">01 — WEDDING</span><div class="tile-focus">
-<img alt="Selected event moment" class="tile-photo" loading="lazy" src="assets/wedding-stage.jpg"><span class="tile-orbit"></span><span class="tile-big-text">THE<br><i>moment</i></span>
-</div>
-<span class="tile-caption">Wedding celebrations <b class="ui-arrow ui-arrow-ne" aria-hidden="true"></b></span></a>
-<a class="work-tile tile-corporate" href="corporate.html"><span class="tile-meta">02 — CORPORATE</span><div class="tile-focus">
-<img alt="Selected event moment" class="tile-photo" loading="lazy" src="assets/corporate-address.jpg"><span class="tile-stage"></span><span class="tile-corporate-text">IN THE<br>ROOM.</span>
-</div>
-<span class="tile-caption">Corporate engagements <b class="ui-arrow ui-arrow-ne" aria-hidden="true"></b></span></a>
-<a class="work-tile tile-bilingual" href="weddings.html#bilingual"><span class="tile-meta">03 — BILINGUAL</span><div class="tile-focus">
-<img alt="Selected event moment" class="tile-photo" loading="lazy" src="assets/hias-blue.jpg"><span class="tile-bilingual-text">dua <i>bahasa.</i><br>one connection.</span>
-</div>
-<span class="tile-caption">Language &amp; connection <b class="ui-arrow ui-arrow-ne" aria-hidden="true"></b></span></a>
-</div></section>
-<section aria-labelledby="youtubeTitle" class="youtube-section section-shell" id="showreel">
-<div class="section-top">
-<span>04 / SEE IT FOR YOURSELF</span><span>IRFAN BEREMCEE · WATCH THE MOMENTS</span>
-</div>
-<div class="youtube-heading">
-<div>
-<p class="overline">THE VOICE. THE ROOM. THE MOMENT.</p>
-<h2 id="youtubeTitle">Press play.<br><em>Meet the host.</em>
-</h2>
-</div>
-<p>There’s only so much a photo can show. Here are seven real clips. See me on the mic and get a feel for how I work.</p>
-</div>
-<div class="youtube-video-grid">
-
-<article class="video-card" data-video-id="sVjrr1zx-KM"><button aria-label="Play Short film 01" class="video-poster" data-video-play="sVjrr1zx-KM" type="button"><img alt="Video thumbnail for Short film 01" loading="lazy" src="https://i.ytimg.com/vi/sVjrr1zx-KM/hqdefault.jpg" referrerpolicy="no-referrer"><span aria-hidden="true" class="video-play-icon"></span><span class="video-index">01 / YouTube Short</span></button><div class="video-meta">
-<span>Short film 01</span><a aria-label="Open Short film 01 on YouTube" href="https://www.youtube.com/watch?v=sVjrr1zx-KM" rel="noopener noreferrer" target="_blank">Watch on YouTube <span class="ui-arrow ui-arrow-ne" aria-hidden="true"></span></a>
-</div></article>
-<article class="video-card" data-video-id="sQYtW431eq8"><button aria-label="Play Short film 02" class="video-poster" data-video-play="sQYtW431eq8" type="button"><img alt="Video thumbnail for Short film 02" loading="lazy" src="https://i.ytimg.com/vi/sQYtW431eq8/hqdefault.jpg" referrerpolicy="no-referrer"><span aria-hidden="true" class="video-play-icon"></span><span class="video-index">02 / YouTube Short</span></button><div class="video-meta">
-<span>Short film 02</span><a aria-label="Open Short film 02 on YouTube" href="https://www.youtube.com/watch?v=sQYtW431eq8" rel="noopener noreferrer" target="_blank">Watch on YouTube <span class="ui-arrow ui-arrow-ne" aria-hidden="true"></span></a>
-</div></article>
-<article class="video-card" data-video-id="l4832GxyxyY"><button aria-label="Play Short film 03" class="video-poster" data-video-play="l4832GxyxyY" type="button"><img alt="Video thumbnail for Short film 03" loading="lazy" src="https://i.ytimg.com/vi/l4832GxyxyY/hqdefault.jpg" referrerpolicy="no-referrer"><span aria-hidden="true" class="video-play-icon"></span><span class="video-index">03 / YouTube Short</span></button><div class="video-meta">
-<span>Short film 03</span><a aria-label="Open Short film 03 on YouTube" href="https://www.youtube.com/watch?v=l4832GxyxyY" rel="noopener noreferrer" target="_blank">Watch on YouTube <span class="ui-arrow ui-arrow-ne" aria-hidden="true"></span></a>
-</div></article>
-<article class="video-card" data-video-id="Se1EySUKX2w"><button aria-label="Play Short film 04" class="video-poster" data-video-play="Se1EySUKX2w" type="button"><img alt="Video thumbnail for Short film 04" loading="lazy" src="https://i.ytimg.com/vi/Se1EySUKX2w/hqdefault.jpg" referrerpolicy="no-referrer"><span aria-hidden="true" class="video-play-icon"></span><span class="video-index">04 / YouTube Short</span></button><div class="video-meta">
-<span>Short film 04</span><a aria-label="Open Short film 04 on YouTube" href="https://www.youtube.com/watch?v=Se1EySUKX2w" rel="noopener noreferrer" target="_blank">Watch on YouTube <span class="ui-arrow ui-arrow-ne" aria-hidden="true"></span></a>
-</div></article>
-<article class="video-card" data-video-id="afVYgp3-zP4"><button aria-label="Play Short film 05" class="video-poster" data-video-play="afVYgp3-zP4" type="button"><img alt="Video thumbnail for Short film 05" loading="lazy" src="https://i.ytimg.com/vi/afVYgp3-zP4/hqdefault.jpg" referrerpolicy="no-referrer"><span aria-hidden="true" class="video-play-icon"></span><span class="video-index">05 / YouTube Short</span></button><div class="video-meta">
-<span>Short film 05</span><a aria-label="Open Short film 05 on YouTube" href="https://www.youtube.com/watch?v=afVYgp3-zP4" rel="noopener noreferrer" target="_blank">Watch on YouTube <span class="ui-arrow ui-arrow-ne" aria-hidden="true"></span></a>
-</div></article>
-<article class="video-card" data-video-id="1ThYeK5y-CM"><button aria-label="Play Featured video 06" class="video-poster" data-video-play="1ThYeK5y-CM" type="button"><img alt="Video thumbnail for Featured video 06" loading="lazy" src="https://i.ytimg.com/vi/1ThYeK5y-CM/hqdefault.jpg" referrerpolicy="no-referrer"><span aria-hidden="true" class="video-play-icon"></span><span class="video-index">06 / YouTube video</span></button><div class="video-meta">
-<span>Featured video 06</span><a aria-label="Open Featured video 06 on YouTube" href="https://www.youtube.com/watch?v=1ThYeK5y-CM" rel="noopener noreferrer" target="_blank">Watch on YouTube <span class="ui-arrow ui-arrow-ne" aria-hidden="true"></span></a>
-</div></article>
-<article class="video-card" data-video-id="lw_I4qJFunM"><button aria-label="Play Short film 07" class="video-poster" data-video-play="lw_I4qJFunM" type="button"><img alt="Video thumbnail for Short film 07" loading="lazy" src="https://i.ytimg.com/vi/lw_I4qJFunM/hqdefault.jpg" referrerpolicy="no-referrer"><span aria-hidden="true" class="video-play-icon"></span><span class="video-index">07 / YouTube Short</span></button><div class="video-meta">
-<span>Short film 07</span><a aria-label="Open Short film 07 on YouTube" href="https://www.youtube.com/watch?v=lw_I4qJFunM" rel="noopener noreferrer" target="_blank">Watch on YouTube <span class="ui-arrow ui-arrow-ne" aria-hidden="true"></span></a>
-</div></article>
-</div>
-<p class="youtube-footer-note">Tap a video to play here, or open it on YouTube. Videos load only when you choose to watch.</p>
-</section>
-<section class="home-about section-shell" id="about"><div class="section-top">
-<span>05 / BEHIND THE MIC</span><span>THE PERSON, NOT JUST THE PERSONA</span>
-</div>
-<div class="about-grid">
+<section class="home-about section-shell" id="about">
+<div class="about-grid" id="hello">
 <div class="about-graphic">
 <img alt="Irfan in a black suit at a professional engagement" loading="lazy" src="assets/corporate-partner.jpg"><small>THE PERSON BEHIND THE MIC</small>
 </div>
 <div class="about-text">
-<p class="overline">SIAPA IRFAN?</p>
-<h2>Yes, I take the job seriously.<br><em>Myself? Not too much.</em>
-</h2>
+<h2>Siapa Irfan?</h2>
 <p>The best part of hosting is getting to know the people behind the occasion. Not just the programme, but who matters, what makes your guests laugh, and those little details you hope someone will notice.</p>
 <p>I care about the timing and the transitions, of course. But I also want you to feel comfortable picking up the phone and saying, “Irfan, boleh kita discuss something?” That’s the working relationship I’m here for.</p>
 </div>
-</div></section></main>
+</div></section>
+</main>
 <footer class="footer" id="enquiry"><div class="footer-top">
 <div>
 <p class="overline">NO NEED FOR A PERFECT PLAN. JUST SAY HELLO.</p>
