@@ -1,8 +1,8 @@
-/* Shared programme: the room stays wine; the event photographs supply the colour. */
+/* Shared programme: the room stays ivory; the event photographs supply the colour. */
 :root{
-  color-scheme:dark;
-  --ink:#30171d;--surface:#3b1d25;--deep:#251419;--fg:#f7f2f2;--muted:#cabcc1;
-  --cue:#ffc1bd;--line:#705157;--serif:Georgia,"Times New Roman",serif;
+  color-scheme:light;
+  --ink:#f4f3e9;--surface:#e4e8cf;--deep:#f4f3e9;--fg:#181211;--muted:#45483e;
+  --cue:#384333;--line:#878d79;--serif:Georgia,"Times New Roman",serif;
   --sans:"Helvetica Neue",Helvetica,Arial,sans-serif;
   --site-width:80rem;--gutter:clamp(1.125rem,4.8vw,4.75rem);
   font-family:var(--sans);background:var(--ink);color:var(--fg);line-height:1.55;
@@ -82,7 +82,7 @@ button{border:0;background:none;padding:0}
 .video-meta span,.media-info h3{font:500 1.1rem/1.4 var(--sans)}
 .video-meta>a,.media-info a{display:inline-flex;align-items:center;min-height:44px;font-size:.9rem}
 dialog{width:min(38rem,calc(100% - 1.5rem));max-height:90vh;max-height:90dvh;overflow:auto;overscroll-behavior:contain;margin:auto;border:1px solid var(--line);background:var(--surface);color:var(--fg);padding:clamp(1.25rem,4vw,2.75rem)}
-dialog::backdrop{background:rgb(19 10 13 / .82)}
+dialog::backdrop{background:rgb(24 18 17 / .82)}
 dialog h2{font-size:clamp(1.9rem,4vw,2.9rem);letter-spacing:-.035em;padding-right:2rem}
 dialog h3{font:600 1.05rem var(--sans);margin-top:1.4rem}
 dialog p,dialog label{margin-top:.85rem}dialog p{color:var(--muted)}

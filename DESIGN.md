@@ -4,8 +4,7 @@ The job of this portfolio is to put a real host in front of a couple or organise
 
 ## Look
 
-- The Midnight Maven reference contributes the continuous wine field and expressive serif scale. The Murakami reference contributes the relationship between a portrait, a name and a catalogue of work. Neither supplies production artwork or copy.
-- Use deep wine (#30171d) from navigation to footer, #3b1d25 for a raised form or menu, pale text (#f7f2f2) and a quieter but legible #cabcc1 for captions. Reserve the blush cue (#ffc1bd) for a booking action, keyboard focus or active control. No sticky slogan strip or abrupt return to ivory.
+- Use the references for serif scale and portrait composition only. Keep the live Irfan BerEmcee palette: ivory (#f4f3e9), sage (#e4e8cf), espresso (#181211) and charcoal. Use a darker green for legible interactive accents. No burgundy or yellow banner.
 - Set names, group titles and firsthand quotations in the editorial serif; use the quieter sans for practical information. Both are local font stacks. No font fetch on first load.
 - A documentary image must do a job: show Irfan with the mic, distinguish a coordinator from an emcee, or document the named engagement. Do not place a headline over a face; do not turn a still into a fake video thumbnail.
 - Two full-row links decide the client's event path. Footage gets a screening spread; the About page gets a ruled credits list; crew and emcees have separate rosters. Do not pour these different kinds of information into the same tile layout.
