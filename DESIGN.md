@@ -1,19 +1,22 @@
-# Irfan BerEmcee: design direction
+# Irfan BerEmcee — house programme
 
-Think of the home page as an emcee's stage poster with a short programme attached. Visitors are couples and organisers choosing someone to speak to their guests. They need to recognise Irfan, hear him host a real event, and ask about a date. Those are better tests than whether the page looks expensive.
+The job of this portfolio is to put a real host in front of a couple or organiser: see Irfan, hear him at an event, and enquire about a date. His own photos, recorded hello, bilingual voice and credited events carry the identity.
 
-## Art direction
-- Use Irfan's own wedding and corporate photography. Faces and microphones matter more than borders around the image. Give the photograph and headline separate space on narrow screens.
-- The opening composition uses stage charcoal (#151413), warm paper (#faf7ef) and light amber (#ffca52) to mark the primary action. Set the name in the existing bold Manrope face. Use the existing serif for a signed line or a quotation, not every heading.
-- The references inform scale, contrast and the transition from a dark introduction to a light portfolio. Do not borrow the speakers' identities, logos, counters, copy, or screenshot assets.
-- The Weddings and HIAS pages can be warmer and more intimate. Corporate should prioritise named events and protocol. Do not force every page into an identical poster.
-- Use natural BM/English where Irfan would actually speak it. Keep his tagline, recorded greeting and clients' original wording. Remove a slogan or section number when it adds no information. Never invent a date, testimonial, client logo, performance metric or royal appointment.
+## Look
 
-## Decisions visitors should not have to puzzle out
-- [Hick’s Law](https://lawsofux.com/hicks-law/): show two contrasting real clips first; keep the rest available under a plainly labelled disclosure.
-- [Law of Proximity](https://lawsofux.com/law-of-proximity/): keep the event name, wedding/corporate context and direct YouTube link with the corresponding clip. Keep HIAS emcee profiles separate from coordinators.
-- [Fitts’s Law](https://lawsofux.com/fittss-law/): make the entire labelled action tappable with space from its neighbour. Our target for primary actions is at least 44 CSS pixels high; that number is our project convention, not a claim made by the law.
-- The greeting is optional and silent on load. The user can stop it; the page remains usable without sound. No forced entrance screen. The enquiry button opens the existing enquiry form; it does not check a live calendar.
+- The Midnight Maven reference contributes the continuous wine field and expressive serif scale. The Murakami reference contributes the relationship between a portrait, a name and a catalogue of work. Neither supplies production artwork or copy.
+- Use deep wine (#30171d) from navigation to footer, #3b1d25 for a raised form or menu, pale text (#f7f2f2) and a quieter but legible #cabcc1 for captions. Reserve the blush cue (#ffc1bd) for a booking action, keyboard focus or active control. No sticky slogan strip or abrupt return to ivory.
+- Set names, group titles and firsthand quotations in the editorial serif; use the quieter sans for practical information. Both are local font stacks. No font fetch on first load.
+- A documentary image must do a job: show Irfan with the mic, distinguish a coordinator from an emcee, or document the named engagement. Do not place a headline over a face; do not turn a still into a fake video thumbnail.
+- Two full-row links decide the client's event path. Footage gets a screening spread; the About page gets a ruled credits list; crew and emcees have separate rosters. Do not pour these different kinds of information into the same tile layout.
 
-## Review
-Try the homepage at a phone width and on desktop. Can you find a wedding clip, distinguish it from a corporate engagement and open the enquiry form without listening to the greeting? Check keyboard operation, visible focus, image cropping, long titles and whether the original WhatsApp flow still works. State exactly which checks were performed.
+## Interactions
+
+- [Hick’s Law](https://lawsofux.com/hicks-law/): show Weddings and Corporate as the two booking paths. Feature two contrasting real clips before the optional archive.
+- [Proximity](https://lawsofux.com/law-of-proximity/): put event name and direct YouTube link beside the film; year beside the hosting credit; the voice control beneath the portrait.
+- [Fitts’s Law](https://lawsofux.com/fittss-law/): make the whole service row clickable. Use at least 44px-high primary controls; fit all review indicators on a single line with separate hit areas. This dimension is our project convention.
+- Keep the microphone silent until tapped, preserve a stop control and visible playback feedback, respect reduced motion, and keep a direct WhatsApp alternative. The date enquiry is not a live availability check.
+
+## Before changing the design
+
+Review it against the [anti-slop rulebook](https://github.com/miqdadbadjuber/anti-slop): can you explain why a layout, icon or line of copy belongs to this host? Keep actual testimonials and all published event names/years intact. Do not invent logos, client quotes, stats, or honorary roles. Verify keyboard order, phone reflow, subject crops, media playback and the route from landing to enquiry; distinguish static checks from browser tests.

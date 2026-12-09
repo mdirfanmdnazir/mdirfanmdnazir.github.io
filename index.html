@@ -4,25 +4,14 @@
 <head>
 <meta charset="utf-8">
 <meta content="width=device-width,initial-scale=1" name="viewport">
-<meta content="#171210" name="theme-color">
+<meta content="#30171d" name="theme-color">
 <meta content="Irfan Beremcee: bilingual professional emcee for weddings, corporate events and moderation in Malaysia." name="description">
-<link href="https://fonts.googleapis.com" rel="preconnect">
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap" rel="stylesheet">
-<link href="style.css" rel="stylesheet">
+<link href="studio.css" rel="stylesheet">
+<link href="home-edit.css" rel="stylesheet">
 <script defer src="config.js"></script><script defer src="site.js"></script><title>Irfan Beremcee | Wedding &amp; Corporate Emcee</title>
-<link href="v6.css" rel="stylesheet">
-<link href="v7.css" rel="stylesheet">
-<link href="v8.css" rel="stylesheet">
-<link href="v11.css" rel="stylesheet">
-<script defer src="reviews-carousel.js"></script><link href="v13.css" rel="stylesheet">
-<link href="v14.css" rel="stylesheet">
-<link href="v15.css" rel="stylesheet">
-<link href="v16.css" rel="stylesheet">
-<script defer src="youtube-gallery.js"></script><link href="refinements.css?v=20261116-royal" rel="stylesheet">
-<link href="mic-hello.css?v=20261119" rel="stylesheet">
-<script defer src="mic-hello.js?v=20261119"></script>
-<link rel="stylesheet" href="stage-home.css">
+<script defer src="reviews-carousel.js"></script>
+<script defer src="youtube-gallery.js"></script>
+<script defer src="mic-hello.js"></script>
 </head>
 
 <body class="home-page">
@@ -31,25 +20,32 @@
 <nav class="navlinks" id="navlinks" aria-label="Main navigation"><a href="weddings.html">Weddings</a><a href="corporate.html">Corporate</a><a href="hias.html">HIAS Acara</a><a href="index.html#showreel">Portfolio</a><a href="index.html#reviews">Reviews</a><a href="about.html">Siapa Irfan?</a><button class="nav-action enquiry-trigger" data-enquiry="Other event" type="button">Check your date <span class="ui-arrow ui-arrow-ne" aria-hidden="true"></span></button></nav></header>
 
 <main id="main">
-<section class="home-hero stage-hero" aria-labelledby="stage-title">
-  <div class="stage-visual home-hero-right"><img src="assets/emcee-irfan-portrait.jpg" alt="Irfan in baju Melayu, welcoming wedding guests with a microphone." fetchpriority="high" width="854" height="1280"></div>
-  <div class="stage-copy">
-    <p class="stage-location">Bilingual emcee <span> / </span> Kuala Lumpur</p>
-    <h1 id="stage-title">Irfan<br>BerEmcee<span>.</span></h1>
-    <p class="stage-intro">Saya Irfan. I host akad nikah, wedding receptions and corporate events in Bahasa Melayu and English.</p>
-    <div class="stage-actions"><button type="button" class="enquiry-trigger stage-check" data-enquiry="Other event">Enquire about your date</button><a href="#showreel">Watch me host</a></div>
+<section class="home-hero opening score-width" aria-labelledby="stage-title">
+  <h1 class="opening-name" id="stage-title">Irfan <i>BerEmcee</i></h1>
+  <figure class="opening-portrait"><img src="assets/emcee-irfan-portrait.jpg" alt="Irfan in baju Melayu, speaking to wedding guests." fetchpriority="high" width="854" height="1280"></figure>
+  <div class="opening-intro">
+    <p><span lang="ms">Salam, saya Irfan.</span> I host akad nikah, wedding receptions and corporate events in Bahasa Melayu and English. I’m based in Kuala Lumpur.</p>
+    <button type="button" class="cta enquiry-trigger opening-enquiry" data-enquiry="Other event">Enquire about your date</button>
+  </div>
+  <div class="opening-sound">
     <button class="mic-hello" data-mic-hello type="button" aria-label="Play Irfan’s welcome greeting" aria-pressed="false" aria-describedby="micHint" hidden>
 <span class="mic-disc" aria-hidden="true"><svg viewBox="0 0 32 32"><rect x="11" y="3" width="10" height="17" rx="5"/><path d="M7 14v2a9 9 0 0 0 18 0v-2M16 25v5M11 30h10M12 9h8M12 13h8"/></svg></span>
-<span class="mic-copy"><strong id="micLabel">Tap the mic. Meet your emcee.</strong><small id="micHint">A quick hello, in my own voice.</small></span>
+<span class="mic-copy"><strong id="micLabel">Hear my hello</strong><small id="micHint">Play a voice note from Irfan.</small></span>
 <span class="mic-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
 </button>
 <audio id="micGreeting" preload="none" src="assets/irfan-welcome.m4a"></audio>
 <span class="mic-status" id="micStatus" role="status" aria-live="polite"></span>
   </div>
 </section>
-<div aria-label="Irfan Beremcee hosting philosophy" class="signature-ribbon" role="note"><span class="signature-ribbon-copy">It may be one of my days, but it is your only day.</span></div>
+<section class="event-index score-width" id="services" aria-labelledby="event-index-title">
+  <h2 id="event-index-title">Your event</h2>
+  <div class="event-index-list">
+    <a href="weddings.html"><h3>Weddings</h3><span>Akad nikah &amp; receptions</span></a>
+    <a href="corporate.html"><h3>Corporate</h3><span>Conferences, ceremonies &amp; dinners</span></a>
+  </div>
+</section>
 <div id="work"><section id="showreel" class="youtube-section section-shell stage-work" aria-labelledby="youtubeTitle">
-<h2 id="youtubeTitle">Watch me host.</h2>
+<h2 id="youtubeTitle">Watch me host</h2>
 <div class="stage-pair"><article class="video-card" data-video-id="lw_I4qJFunM"><button class="video-poster" type="button" data-video-play="lw_I4qJFunM" aria-label="Play Royal wedding protocol"><img src="https://i.ytimg.com/vi/lw_I4qJFunM/hqdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="video-play-icon" aria-hidden="true"></span></button>
 <div class="video-meta"><div><small>Wedding</small><span>Royal wedding protocol</span></div><a href="https://www.youtube.com/watch?v=lw_I4qJFunM" target="_blank" rel="noopener noreferrer" aria-label="Watch Royal wedding protocol on YouTube">YouTube</a></div></article>
 <article class="video-card" data-video-id="sQYtW431eq8"><button class="video-poster" type="button" data-video-play="sQYtW431eq8" aria-label="Play Commonwealth Games Athletes Appreciation Dinner"><img src="https://i.ytimg.com/vi/sQYtW431eq8/hqdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="video-play-icon" aria-hidden="true"></span></button>
@@ -65,30 +61,8 @@
 <article class="video-card" data-video-id="1ThYeK5y-CM"><button class="video-poster" type="button" data-video-play="1ThYeK5y-CM" aria-label="Play Gadaffi &amp; Khue’s photo dash"><img src="https://i.ytimg.com/vi/1ThYeK5y-CM/hqdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="video-play-icon" aria-hidden="true"></span></button>
 <div class="video-meta"><div><small>Wedding</small><span>Gadaffi &amp; Khue’s photo dash</span></div><a href="https://www.youtube.com/watch?v=1ThYeK5y-CM" target="_blank" rel="noopener noreferrer" aria-label="Watch Gadaffi &amp; Khue’s photo dash on YouTube">YouTube</a></div></article></div></details>
 </section></div>
-<section class="service-intro section-shell" id="services"><h2 class="stage-heading">What are you planning?</h2>
-<div class="service-cards">
-<a class="service-card service-wedding" href="weddings.html"><div class="card-art card-wedding-art">
-<img alt="Irfan hosting a wedding ceremony" class="card-art-photo" loading="lazy" src="assets/wedding-stage.jpg">
-</div>
-<div class="service-card-bottom">
-<div>
-<h3>Weddings</h3>
-<p>Personal wedding hosting, storytelling and easy bilingual flow. HIAS team support is a separate service.</p>
-</div>
-<span class="card-arrow ui-arrow ui-arrow-ne" aria-hidden="true"></span>
-</div></a><a class="service-card service-corp" href="corporate.html"><div class="card-art card-corp-art">
-<img alt="Irfan delivering a formal address on stage" class="card-art-photo" loading="lazy" src="assets/corporate-address.jpg">
-</div>
-<div class="service-card-bottom">
-<div>
-<h3>Corporate</h3>
-<p>Conferences, formal ceremonies and moderation, handled with clarity, control and presence.</p>
-</div>
-<span class="card-arrow ui-arrow ui-arrow-ne" aria-hidden="true"></span>
-</div></a>
-</div></section>
 <section aria-labelledby="irfan-testimonials-heading" class="testimonials testimonials--home" id="reviews"><div class="reviews-inner">
-<h2 id="irfan-testimonials-heading" class="stage-heading">In their words.</h2>
+<h2 id="irfan-testimonials-heading" class="stage-heading">Couples on the day</h2>
 <div aria-label="Irfan Beremcee client reviews" class="review-carousel" data-carousel="reviews">
 <div class="carousel-toolbar">
 <span class="carousel-swipe-hint">Client reviews</span><div class="carousel-controls">
@@ -198,35 +172,18 @@
 </article>
 </div>
 </div>
-<div class="review-bottom">
-<p>Planning your own majlis?</p>
-<button class="cta cta-espresso enquiry-trigger" data-enquiry="Other event" type="button">Talk about your event <span class="ui-arrow ui-arrow-ne" aria-hidden="true"></span></button>
-</div>
 </div></section>
-<section aria-label="Explore HIAS Acara" class="home-hias-feature" id="hias-partner"><div class="home-hias-image"><img alt="HIAS Acara wedding team and couple on a dramatic floral stage" loading="lazy" src="assets/hias-red.jpg"></div>
-<div class="home-hias-copy">
-
-<img alt="HIAS Acara" class="home-hias-logo" src="assets/hias-wordmark.png"><h2>Meet the HIAS Acara team.</h2>
-<p>Need someone to cue the entrance, welcome your guests or look after sound? Meet the coordinators and emcees I work with.</p>
-<a class="inline-editorial-link" href="hias.html">Meet the team <span class="ui-arrow ui-arrow-ne" aria-hidden="true"></span></a>
-</div></section>
-<section class="home-about section-shell" id="about">
-<div class="about-grid" id="hello">
-<div class="about-graphic">
-<img alt="Irfan in a black suit at a professional engagement" loading="lazy" src="assets/corporate-partner.jpg"><small>THE PERSON BEHIND THE MIC</small>
-</div>
-<div class="about-text">
-<h2>Siapa Irfan?</h2>
-<p>I’m Irfan, a bilingual emcee based in Kuala Lumpur. Some days I’m welcoming two families at an akad nikah; on others, I’m opening a ministerial roundtable.</p>
-<a class="inline-editorial-link" href="about.html">About Irfan and selected hosting credits</a>
-</div>
-</div></section>
+<section class="backstage score-width" id="hias-partner" aria-labelledby="backstage-title">
+  <figure><img alt="The HIAS Acara crew with a couple on their wedding stage." src="assets/hias-red.jpg" loading="lazy"></figure>
+  <div><h2 id="backstage-title">HIAS Acara</h2>
+  <p>While I’m on the mic, someone needs to cue the entrance and keep an eye on the floor. Meet the emcees and coordinators I work with.</p>
+  <a href="hias.html">Meet the team</a></div>
+</section>
+<aside class="credits-note score-width" id="about" aria-label="More about Irfan"><p id="hello">Looking for previous events?</p><a href="about.html#hosting-credits">See my hosting credits</a></aside>
 </main>
 <footer class="footer" id="enquiry"><div class="footer-top">
 <div>
-<p class="overline">NO NEED FOR A PERFECT PLAN. JUST SAY HELLO.</p>
-<h2>Tell me what you’re<br><em>dreaming up.</em>
-</h2>
+<h2>Have a date in mind?</h2>
 </div>
 <button class="cta cta-ivory enquiry-trigger" data-enquiry="Other event" type="button">Start a conversation <span class="ui-arrow ui-arrow-ne" aria-hidden="true"></span></button>
 </div>
@@ -240,9 +197,7 @@
 <dialog aria-labelledby="enquiryHeading" id="enquiryDialog">
 <form id="enquiryForm" aria-describedby="enquiryIntro">
 <button aria-label="Close enquiry dialog" class="modal-close" id="closeDialog" type="button"><span class="ui-close" aria-hidden="true"></span></button>
-<p class="overline">YOUR DATE · YOUR OCCASION</p>
-<h2 id="enquiryHeading">Let's see what<br><em>we can create.</em>
-</h2>
+<h2 id="enquiryHeading">Check your date</h2>
 <p class="form-intro" id="enquiryIntro">Just the basics for now. Share what you have in mind and we’ll pick up the conversation on WhatsApp. Nothing is booked until we confirm it together.</p>
 <label>Your name <input autocomplete="name" name="name" placeholder="How shall we address you?" required=""></label>
 <div class="form-pair">
@@ -279,13 +234,12 @@
 </form></dialog>
 <dialog id="privacyDialog" aria-labelledby="privacyHeading" aria-describedby="privacyIntro"><div class="privacy-content">
 <button type="button" class="modal-close" id="closePrivacy" aria-label="Close privacy information"><span class="ui-close" aria-hidden="true"></span></button>
-<p class="overline">YOUR DETAILS · YOUR CHOICE</p>
-<h2 id="privacyHeading">Privacy, plainly.</h2>
+<h2 id="privacyHeading">Privacy</h2>
 <p id="privacyIntro">This information applies to enquiries for IRFAN BEREMCEE and HIAS Acara.</p>
 <h3>Your enquiry</h3>
 <p>The form prepares your message on your device. Preparing an enquiry opens WhatsApp with that message. We receive it in our business conversation when you press Send. This website does not save your form entries or confirm a booking.</p>
 <h3>External services</h3>
-<p>This website uses Google Fonts and YouTube thumbnails, which may connect to Google as the page loads. Choosing a YouTube video loads its player. WhatsApp handles your enquiry under its own privacy policy. These services may receive technical information such as your IP address.</p>
+<p>Video thumbnails may connect to YouTube when they come into view. Playing a clip loads its player or opens YouTube. If you send an enquiry, WhatsApp handles it under its own privacy policy. These services may receive your IP address.</p>
 <p><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google privacy policy <span class="ui-arrow ui-arrow-ne" aria-hidden="true"></span></a><br><a href="https://www.whatsapp.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">WhatsApp privacy policy <span class="ui-arrow ui-arrow-ne" aria-hidden="true"></span></a></p>
 <h3>How we use your message</h3>
 <p>We use the details you send to discuss your event, check availability and arrange the agreed service. To correct your information or ask about deleting enquiry details, contact us on <a href="https://wa.me/601154572809" target="_blank" rel="noopener noreferrer">WhatsApp at +60 11-5457 2809</a>.</p>
@@ -293,4 +247,5 @@
 </div></dialog>
 </body>
 </html>
+
 

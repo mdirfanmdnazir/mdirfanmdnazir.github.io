@@ -11,7 +11,7 @@
     hero.classList.remove('mic-playing');
     button.setAttribute('aria-pressed', 'false');
     button.setAttribute('aria-label', 'Play Irfan’s welcome greeting');
-    label.textContent = started ? 'One more hello?' : 'Tap the mic. Meet your emcee.';
+    label.textContent = started ? 'Play my hello again' : 'Hear my hello';
     pending = false;
   };
   button.addEventListener('click', async () => {
@@ -38,7 +38,7 @@
     hero.classList.add('mic-playing');
     button.setAttribute('aria-pressed', 'true');
     button.setAttribute('aria-label', 'Stop Irfan’s welcome greeting');
-    label.textContent = 'A little hello from Irfan.';
+    label.textContent = 'Stop my hello';
     status.textContent = 'Welcome greeting playing. Tap the mic to stop.';
   });
   audio.addEventListener('ended', () => { settle(); status.textContent = 'Welcome! Make yourself at home.'; });
@@ -52,3 +52,4 @@
   }, true);
   button.hidden = false;
 })();
+

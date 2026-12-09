@@ -1,6 +1,7 @@
 (() => {
   const menu = document.querySelector('#menuToggle');
   const nav = document.querySelector('#navlinks');
+  if (menu && nav) document.documentElement.classList.add('menu-ready');
   function closeMenu() {
     nav?.classList.remove('open');
     menu?.setAttribute('aria-expanded', 'false');
@@ -92,3 +93,4 @@
   document.querySelectorAll('.privacy-trigger').forEach(button => button.addEventListener('click', () => privacyDialog?.showModal()));
   document.querySelector('#closePrivacy')?.addEventListener('click', () => privacyDialog?.close());
 })();
+
