@@ -198,3 +198,21 @@
   .opening-name { font-size: clamp(3.45rem, 17vw, 4.1rem); }
   .event-index-list a { grid-template-columns: 1fr; row-gap: .3rem; }
 }
+.opening{grid-template:"name portrait" auto "intro portrait" auto "sound portrait" 1fr "booking booking" auto / minmax(0,1fr) minmax(0,1fr);gap:0;align-items:start;padding-block:clamp(1.6rem,4vw,4rem) 0}
+.opening-name{font:700 clamp(4.5rem,13vw,11rem)/.93 var(--serif);letter-spacing:-.065em;padding-top:.12em;align-self:end}
+.opening-name i{margin:0;font-size:.65em;font-weight:400}
+.opening-portrait{align-self:end;width:100%;aspect-ratio:370/460;background:none}
+.opening-portrait img{position:absolute;width:230.81%;max-width:none;height:auto;left:-87.57%;top:-78.26%;clip-path:url(#host-outline)}
+.opening-intro{align-self:start;padding:clamp(.75rem,3vw,2.5rem) .5rem .85rem 0}
+.opening-intro p{font:400 clamp(1.05rem,3vw,2.3rem)/1.18 var(--serif);color:var(--fg);max-width:17ch;margin:0}
+.opening-sound{width:auto;max-width:100%}
+.opening-sound .mic-hello{width:auto;max-width:100%;border:0;border-radius:2rem;background:#485540;color:#fff;padding:.5rem .85rem;min-height:44px;gap:.4rem}
+.mic-hello:hover .mic-copy strong,.mic-playing .mic-hello{color:white}
+.mic-disc,.mic-wave{display:none}.mic-copy small{display:none}.mic-hello:before{content:"▶";font-size:.85em}.mic-hello[aria-pressed=true]:before{content:"■"}
+.opening-enquiry{grid-area:booking;background:var(--fg);border-color:var(--fg);color:var(--ink);font:400 clamp(1.25rem,3vw,2rem) var(--serif);width:100%}
+.home-page .stage-work{padding-top:clamp(2rem,4vw,4rem)}.stage-pair{display:block}.stage-pair>article,.stage-pair>article:nth-child(2){border-top:1px solid var(--line);padding:.5rem 0}
+.reel-row{width:100%;display:flex;align-items:center;justify-content:space-between;gap:.7rem;min-height:48px;text-align:left;font:400 clamp(1.25rem,3vw,2rem)/1.2 var(--serif)}
+.reel-row span{display:grid;place-items:center;border-radius:50%;background:#485540;color:white;width:2rem;height:2rem;flex:none;font-size:.9rem}
+.direct-film{font-size:.875rem;color:var(--muted)}.stage-pair .video-poster{max-width:48rem}
+.home-page .brand{font:700 1.7rem var(--serif)}.home-page .menu-toggle{width:auto;padding-inline:.5rem}
+@media(max-width:47rem){.opening{grid-template-columns:minmax(0,1fr) minmax(0,.98fr)}.opening-name{font-size:clamp(3.35rem,15vw,6.2rem)}.opening-intro p{font-size:clamp(1rem,4.6vw,1.55rem)}.opening-sound{padding-bottom:.65rem}.mic-copy strong{font-size:.9rem}}
