@@ -16,7 +16,7 @@
       }
 
       const frame = document.createElement('iframe');
-      const label = poster.getAttribute('aria-label')?.replace(/^Play\s+/i, '') || 'Event video';
+      const label = poster.closest('.video-card')?.querySelector('.video-meta span')?.textContent || 'Event video';
       frame.title = `Irfan Beremcee · ${label}`;
       frame.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0&playsinline=1`;
       frame.referrerPolicy = 'strict-origin-when-cross-origin';
@@ -32,4 +32,3 @@
     });
   }
 })();
-
