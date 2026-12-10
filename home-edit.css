@@ -32,20 +32,15 @@
   letter-spacing: -.075em;
 }
 .opening-portrait {
-  position: relative;
   grid-area: portrait;
+  align-self: end;
   margin: 0;
   width: 100%;
-  aspect-ratio: 1 / 1.01;
-  overflow: hidden;
-  background: var(--surface);
 }
 .opening-portrait img {
   display: block;
   width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: 53% 36%;
+  height: auto;
 }
 .opening-intro {
   align-self: end;
@@ -182,7 +177,6 @@
   }
   .opening-name { align-self: center; padding: 0; font-size: clamp(4.3rem, 15vw, 7.5rem); }
   .opening-name i { margin-left: .05em; font-size: .62em; }
-  .opening-portrait { aspect-ratio: 4 / 5; }
   .opening-intro { padding-block: 1.35rem .4rem; max-width: 36rem; }
   .opening-intro p { margin-bottom: 1rem; max-width: none; }
   .opening-sound { width: min(100%, 25rem); }
@@ -201,8 +195,6 @@
 .opening{grid-template:"name portrait" auto "intro portrait" auto "sound portrait" 1fr "booking booking" auto / minmax(0,1fr) minmax(0,1fr);gap:0;align-items:start;padding-block:clamp(1.6rem,4vw,4rem) 0}
 .opening-name{font:700 clamp(4.5rem,13vw,11rem)/.93 var(--serif);letter-spacing:-.065em;padding-top:.12em;align-self:end}
 .opening-name i{margin:0;font-size:.65em;font-weight:400}
-.opening-portrait{align-self:end;width:100%;aspect-ratio:370/460;background:none}
-.opening-portrait img{position:absolute;width:230.81%;max-width:none;height:auto;left:-87.57%;top:-78.26%;clip-path:url(#host-outline)}
 .opening-intro{align-self:start;padding:clamp(.75rem,3vw,2.5rem) .5rem .85rem 0}
 .opening-intro p{font:400 clamp(1.05rem,3vw,2.3rem)/1.18 var(--serif);color:var(--fg);max-width:17ch;margin:0}
 .opening-sound{width:auto;max-width:100%}
